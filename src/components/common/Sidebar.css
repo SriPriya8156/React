@@ -1,0 +1,23 @@
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  border-right: 1px solid #dee2e6;
+  background-color: #f8f9fa; /* light gray background */
+}
+
+.sidebar h5 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.sidebar .nav-link {
+  color: #495057;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #e9ecef;
+  color: #0dfded; 
+}
